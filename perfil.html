@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Perfil - Central de Contas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container fade-in">
+    <h2>Bem-vindo(a), <span id="userEmail"></span></h2>
+
+    <div class="profile-section">
+      <img id="imagemPerfil" src="default-avatar.png" width="180" alt="Foto de perfil">
+      <input type="file" id="fotoPerfil" accept="image/*">
+      <button id="uploadBtn">Enviar Foto</button>
+    </div>
+
+    <button id="logoutBtn" class="btn-outline">Sair</button>
+    <p id="msg"></p>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

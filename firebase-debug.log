@@ -1,0 +1,58 @@
+[debug] [2025-10-17T01:56:25.829Z] ----------------------------------------------------------------------
+[debug] [2025-10-17T01:56:25.832Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\sarah\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-10-17T01:56:25.833Z] CLI Version:   14.20.0
+[debug] [2025-10-17T01:56:25.833Z] Platform:      win32
+[debug] [2025-10-17T01:56:25.833Z] Node Version:  v22.16.0
+[debug] [2025-10-17T01:56:25.834Z] Time:          Thu Oct 16 2025 22:56:25 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2025-10-17T01:56:25.834Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\sarah\OneDrive\Área de Trabalho\Central de Contas
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2025-10-17T02:03:36.628Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-10-17T02:03:36.629Z] > authorizing via signed-in user (sarahfroes2005@gmail.com)
+[debug] [2025-10-17T02:03:36.632Z] Checked if tokens are valid: true, expires at: 1760669080630
+[debug] [2025-10-17T02:03:36.632Z] Checked if tokens are valid: true, expires at: 1760669080630
+[debug] [2025-10-17T02:03:36.637Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/auth-projeto-e2011 [none]
+[debug] [2025-10-17T02:03:37.376Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/auth-projeto-e2011 200
+[debug] [2025-10-17T02:03:37.376Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/auth-projeto-e2011 {"projectId":"auth-projeto-e2011","projectNumber":"490580299311","displayName":"auth-projeto","name":"projects/auth-projeto-e2011","resources":{"hostingSite":"auth-projeto-e2011"},"state":"ACTIVE","etag":"1_09b2b28b-e79b-4c99-b830-cc5405187037"}
+[info] i  Using project auth-projeto-e2011 (auth-projeto) . 
+[info] 
+=== Hosting Setup
+[debug] [2025-10-17T02:03:37.412Z] Checked if tokens are valid: true, expires at: 1760669080630
+[debug] [2025-10-17T02:03:37.413Z] Checked if tokens are valid: true, expires at: 1760669080630
+[debug] [2025-10-17T02:03:37.413Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/auth-projeto-e2011 [none]
+[debug] [2025-10-17T02:03:37.775Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/auth-projeto-e2011 200
+[debug] [2025-10-17T02:03:37.776Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/auth-projeto-e2011 {"projectId":"auth-projeto-e2011","projectNumber":"490580299311","displayName":"auth-projeto","name":"projects/auth-projeto-e2011","resources":{"hostingSite":"auth-projeto-e2011"},"state":"ACTIVE","etag":"1_09b2b28b-e79b-4c99-b830-cc5405187037"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
+[info] +  Wrote public/404.html 
+[debug] [2025-10-17T02:03:50.995Z] >>> [apiv2][query] GET https://www.gstatic.com/firebasejs/releases.json [none]
+[debug] [2025-10-17T02:03:51.282Z] <<< [apiv2][status] GET https://www.gstatic.com/firebasejs/releases.json 200
+[debug] [2025-10-17T02:03:51.282Z] <<< [apiv2][body] GET https://www.gstatic.com/firebasejs/releases.json {"current":{"version":"12.4.0","browserURL":"https://www.gstatic.com/firebasejs/12.4.0/firebase.js","packageURL":"https://www.gstatic.com/firebasejs/12.4.0/firebase.tgz"},"live":{"version":"12.4","browserURL":"https://www.gstatic.com/firebasejs/live/12.4/firebase.js","packageURL":"https://www.gstatic.com/firebasejs/live/12.4/firebase.tgz"},"components":{"ai":"https://www.gstatic.com/firebasejs/12.4.0/firebase-ai.js","analytics":"https://www.gstatic.com/firebasejs/12.4.0/firebase-analytics.js","app":"https://www.gstatic.com/firebasejs/12.4.0/firebase-app.js","app-check":"https://www.gstatic.com/firebasejs/12.4.0/firebase-app-check.js","auth":"https://www.gstatic.com/firebasejs/12.4.0/firebase-auth.js","auth/cordova":"https://www.gstatic.com/firebasejs/12.4.0/firebase-auth/cordova.js","auth/web-extension":"https://www.gstatic.com/firebasejs/12.4.0/firebase-auth/web-extension.js","functions":"https://www.gstatic.com/firebasejs/12.4.0/firebase-functions.js","firestore":"https://www.gstatic.com/firebasejs/12.4.0/firebase-firestore.js","firestore/lite":"https://www.gstatic.com/firebasejs/12.4.0/firebase-firestore/lite.js","installations":"https://www.gstatic.com/firebasejs/12.4.0/firebase-installations.js","storage":"https://www.gstatic.com/firebasejs/12.4.0/firebase-storage.js","performance":"https://www.gstatic.com/firebasejs/12.4.0/firebase-performance.js","remote-config":"https://www.gstatic.com/firebasejs/12.4.0/firebase-remote-config.js","messaging":"https://www.gstatic.com/firebasejs/12.4.0/firebase-messaging.js","messaging/sw":"https://www.gstatic.com/firebasejs/12.4.0/firebase-messaging/sw.js","database":"https://www.gstatic.com/firebasejs/12.4.0/firebase-database.js","data-connect":"https://www.gstatic.com/firebasejs/12.4.0/firebase-data-connect.js","firestore.memory":"https://www.gstatic.com/firebasejs/12.4.0/firebase-firestore.memory.js"}}
+[info] +  Wrote public/index.html 
+[info] 
+[info] i  Detected a .git folder at C:\Users\sarah 
+[info] i  Authorizing with GitHub to upload your service account to a GitHub repository's secrets store. 
+[info] 
+[info] Visit this URL on this device to log in:
+[info] https://github.com/login/oauth/authorize?client_id=89cf50f02ac6aaed3484&state=557926264&redirect_uri=http%3A%2F%2Flocalhost%3A9005&scope=read%3Auser%20repo%20public_repo
+[info] 
+[info] Waiting for authentication...
